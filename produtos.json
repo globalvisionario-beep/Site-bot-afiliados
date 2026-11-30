@@ -3,7 +3,7 @@
     "titulo": "Achadinhos da Shopee",
     "subtitulo": "Digite o número que aparece no vídeo e vá direto ao produto."
   },
-  "atualizado_em": "2026-11-29T14:13:42-03:00",
+  "atualizado_em": "2026-11-30T18:42:45-03:00",
   "produtos": [
     {
       "codigo": 1,
@@ -15,10 +15,10 @@
       "preco_original": 96.87,
       "desconto": 77,
       "nota": 4.6,
-      "vendas": 640,
+      "vendas": 634,
       "em_promocao": true,
-      "verificado_em": "2026-11-29T14:13:42-03:00",
-      "link": "https://s.shopee.com.br/9fMlx86X7R"
+      "verificado_em": "2026-11-30T18:42:45-03:00",
+      "link": "https://s.shopee.com.br/9Kk28ZzKgi"
     },
     {
       "codigo": 2,
@@ -30,10 +30,10 @@
       "preco_original": 288.78,
       "desconto": 91,
       "nota": 4.7,
-      "vendas": 8778,
+      "vendas": 8805,
       "em_promocao": true,
-      "verificado_em": "2026-11-29T14:13:42-03:00",
-      "link": "https://s.shopee.com.br/2qWRoZWXzm"
+      "verificado_em": "2026-11-30T18:42:45-03:00",
+      "link": "https://s.shopee.com.br/8pnlXf67IK"
     }
   ],
   "historico_trocas": []
